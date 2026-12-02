@@ -1,6 +1,6 @@
 ---
 title: 03. O princípio aberto e fechado
-parent: Aula 11 - Os princípios S.O.L.I.D
+parent: Aula 12 - Os princípios S.O.L.I.D
 nav_order: 3
 has_children: false
 has_toc: false

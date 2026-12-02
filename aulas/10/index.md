@@ -1,11 +1,7 @@
 ---
-title: Aula 10 - Tratamento de Exceções
+title: Aula 10 - Lambdas e Streams
 nav_order: 10
-has_children: true
+has_children: false
 has_toc: false
-youtubeId: VCdRBb7GTNg
-next: 01-lidando-com-erros
+next: ../11
 ---
-
-{% include youtubePlayer.html id=page.youtubeId %}
-
